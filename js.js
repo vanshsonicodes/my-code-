@@ -117,9 +117,3 @@
 //             images.style.marginLeft="25vw";
 //             el.append(images);
 
-//             res.append(el);
-//         })
-          
-//     })
-    
-// })
