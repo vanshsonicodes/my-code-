@@ -316,4 +316,6 @@ function c() {
 console.log (a(function() { b(function() {c();
     });
 }));
-
+dfwjhbfw
+sddgvasfg
+asgasg
